@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundleDisplayName</key><string>拾空</string>
+    <key>CFBundleName</key><string>拾空</string>
+    <key>CFBundleExecutable</key><string>Shikong</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleIdentifier</key><string>local.shikong.CodexSpace</string>
+    <key>CFBundleShortVersionString</key><string>1.4.0</string>
+    <key>CFBundleVersion</key><string>6</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>仅检查对话明确提到的项目文件是否存在和占用大小，不会清理项目原件。</string>
+    <key>NSDesktopFolderUsageDescription</key><string>仅检查对话提到的项目文件，不会清理桌面上的原件。</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>仅检查对话提到的项目文件，不会清理下载目录里的原件。</string>
+</dict>
+</plist>
