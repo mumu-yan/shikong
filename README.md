@@ -13,6 +13,11 @@
   macOS 14+ · Apple Silicon · 简体中文 · <a href="LICENSE">MIT</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/mumu-yan/shikong/releases/download/v1.4.0/Shikong-1.4.0-macOS-arm64.dmg"><strong>下载拾空 v1.4.0 · DMG（Apple 芯片）</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/mumu-yan/shikong/releases/latest">最新版本与校验文件</a>
+</p>
+
 一次对话结束后，生成的图片、交互作品和记录可能还留在磁盘上。拾空把这些文件按对话归在一起，帮你找到占用最大的项目，查清素材被哪些对话引用，再决定要保留什么。
 
 **扫描在本机完成。** 拾空不会自动清理文件。只有你勾选并确认后，它才会把通过复查的项目移到废纸篓。
@@ -20,6 +25,31 @@
 ![拾空空间概览，按类别显示磁盘占用，并列出占用最大的五个对话](Docs/overview.png)
 
 *上图使用虚构的对话和容量数据。示例中的 5.60 GB 是 Codex 总占用，其中 856 MB 来自可清理的缓存与旧日志。*
+
+## 下载安装
+
+适用于搭载 **Apple 芯片（M 系列）** 且运行 **macOS 14 或更高版本** 的 Mac。Intel Mac 暂不支持。使用安装包无需安装开发工具。
+
+1. [下载拾空 v1.4.0 安装包](https://github.com/mumu-yan/shikong/releases/download/v1.4.0/Shikong-1.4.0-macOS-arm64.dmg)，双击打开 DMG。
+2. 将左侧的「拾空」拖到右侧的「应用程序」文件夹。如果已有旧版，请先按 ⌘Q 退出拾空。
+3. 在访达中推出「拾空 1.4.0」磁盘映像，从「应用程序」打开拾空。
+
+> **首次打开时请注意**
+>
+> 本版采用本地临时签名，未使用 Developer ID 签名，也未通过 Apple 公证。若 macOS 提示无法验证开发者，请先确认下载来源并核对下方的校验值。仅在信任该版本时，按 [Apple 官方说明](https://support.apple.com/zh-cn/102445) 前往「系统设置 → 隐私与安全性」，为拾空选择「仍要打开」。如提示文件损坏或存在恶意软件，请停止安装。
+
+<details>
+<summary>校验下载文件（SHA-256）</summary>
+
+将 DMG 和同一版本的 [SHA256SUMS.txt](https://github.com/mumu-yan/shikong/releases/download/v1.4.0/SHA256SUMS.txt) 放在同一目录。在该目录打开终端，执行以下命令。
+
+```sh
+shasum -a 256 -c SHA256SUMS.txt
+```
+
+输出中应出现 `Shikong-1.4.0-macOS-arm64.dmg: OK`。如校验失败，请勿安装。
+
+</details>
 
 ## 从源码运行
 
